@@ -235,3 +235,35 @@ echo "<hr>";
 var_dump($valodas);
 
 echo "<hr>";
+$valodas = ["PHP", "JavaScript"];
+$valodas[] = "Python";
+$valodas[] = "Java";
+print_r($valodas);
+
+echo "<hr>";
+
+$students = [
+    "vards" => "Anna",
+    "uzvards" => "Ozola",
+    "vecums" => 18,
+    "aktiva" => true
+];
+
+echo $students["vards"];
+echo " " . $students["uzvards"];
+$studenti = [
+    ["vards" => "Anna", "atzime" => 8],
+    ["vards" => "Jānis", "atzime" => 6],
+    ["vards" => "Marta", "atzime" => 10]
+];
+echo "<table border='1'>";
+echo "<tr><th>Vārds</th><th>Atzīme</th></tr>";
+
+foreach ($studenti as $students) {
+    echo "<tr>";
+    echo "<td>" . htmlspecialchars($students["vards"]) . "</td>";
+    echo "<td>" . $students["atzime"] . "</td>";
+    echo "</tr>";
+}
+
+echo "</table>";
